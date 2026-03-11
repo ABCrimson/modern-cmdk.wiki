@@ -1,13 +1,13 @@
 # WASM Search API Reference
 
-Complete API for `@crimson_dev/command-search-wasm` — the optional Rust/WebAssembly trigram search engine.
+Complete API for `modern-cmdk-search-wasm` — the optional Rust/WebAssembly trigram search engine.
 
 ---
 
 ## Installation
 
 ```bash
-pnpm add @crimson_dev/command-search-wasm
+pnpm add modern-cmdk-search-wasm
 ```
 
 The WASM binary is bundled and loaded automatically. No additional build configuration needed.
@@ -19,8 +19,8 @@ The WASM binary is bundled and loaded automatically. No additional build configu
 Creates a WASM-powered search engine that runs on the **main thread**. Drop-in replacement for the default TypeScript engine.
 
 ```typescript
-import { createWasmSearchEngine } from '@crimson_dev/command-search-wasm';
-import { createCommandMachine } from '@crimson_dev/command';
+import { createWasmSearchEngine } from 'modern-cmdk-search-wasm';
+import { createCommandMachine } from 'modern-cmdk';
 
 const wasmEngine = await createWasmSearchEngine();
 
@@ -42,7 +42,7 @@ using machine = createCommandMachine({
 Creates a WASM search engine that runs in a **Web Worker**, keeping the main thread free for rendering.
 
 ```typescript
-import { createWorkerWasmSearchEngine } from '@crimson_dev/command-search-wasm';
+import { createWorkerWasmSearchEngine } from 'modern-cmdk-search-wasm';
 
 const workerEngine = await createWorkerWasmSearchEngine();
 
@@ -158,7 +158,7 @@ try {
 } catch (error) {
   // WASM not supported — fall back to TypeScript engine
   console.warn('WASM search unavailable, using default engine');
-  const { createSearchEngine } = await import('@crimson_dev/command');
+  const { createSearchEngine } = await import('modern-cmdk');
   const engine = createSearchEngine();
 }
 ```

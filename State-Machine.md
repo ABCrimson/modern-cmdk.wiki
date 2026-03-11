@@ -1,11 +1,11 @@
 # State Machine
 
-The core of `@crimson_dev/command` is a pure TypeScript state machine that manages all command palette state.
+The core of `modern-cmdk` is a pure TypeScript state machine that manages all command palette state.
 
 ## Creating a Machine
 
 ```typescript
-import { createCommandMachine, itemId } from '@crimson_dev/command';
+import { createCommandMachine, itemId } from 'modern-cmdk';
 
 // `using` ensures automatic cleanup
 using machine = createCommandMachine({

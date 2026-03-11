@@ -55,7 +55,7 @@ using machine = createCommandMachine({
 Persist frecency data across sessions:
 
 ```typescript
-import { IdbFrecencyStorage } from '@crimson_dev/command';
+import { IdbFrecencyStorage } from 'modern-cmdk';
 
 using machine = createCommandMachine({
   items,

@@ -1,6 +1,6 @@
 # Development Setup
 
-How to clone, build, test, and contribute to `@crimson_dev/command`.
+How to clone, build, test, and contribute to `modern-cmdk`.
 
 ---
 
@@ -32,10 +32,10 @@ pnpm install
 pnpm build
 
 # Build specific package
-pnpm --filter @crimson_dev/command build
-pnpm --filter @crimson_dev/command-react build
-pnpm --filter @crimson_dev/command-search-wasm build
-pnpm --filter @crimson_dev/command-codemod build
+pnpm --filter modern-cmdk build
+pnpm --filter modern-cmdk/react build
+pnpm --filter modern-cmdk-search-wasm build
+pnpm --filter modern-cmdk build
 
 # Build docs
 pnpm --filter docs build
@@ -58,7 +58,7 @@ pnpm test
 pnpm test:coverage
 
 # Run specific test file
-pnpm --filter @crimson_dev/command test -- search.test.ts
+pnpm --filter modern-cmdk test -- search.test.ts
 
 # Run benchmarks
 pnpm bench
@@ -110,7 +110,7 @@ pnpm --filter docs dev
 pnpm --filter playground dev
 
 # Watch mode for core package
-pnpm --filter @crimson_dev/command dev
+pnpm --filter modern-cmdk dev
 ```
 
 ---
@@ -169,7 +169,7 @@ Releases are versioned per-package using semver. Tags follow the format `v{versi
 
 ```bash
 # Update version
-pnpm --filter @crimson_dev/command version patch
+pnpm --filter modern-cmdk version patch
 
 # Build and test
 pnpm build && pnpm test
@@ -178,5 +178,5 @@ pnpm build && pnpm test
 git tag v0.x.x
 
 # Publish
-pnpm --filter @crimson_dev/command publish
+pnpm --filter modern-cmdk publish
 ```

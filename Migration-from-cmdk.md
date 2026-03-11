@@ -2,16 +2,16 @@
 
 ## Automated Migration
 
-The `@crimson_dev/command-codemod` package provides 4 jscodeshift transforms:
+The `modern-cmdk` package provides 4 jscodeshift transforms:
 
 ```bash
-pnpm add -D @crimson_dev/command-codemod
+pnpm add -D modern-cmdk
 
 # Run all transforms
-npx command-codemod import-rewrite "src/**/*.tsx"
-npx command-codemod data-attrs "src/**/*.tsx"
-npx command-codemod forward-ref "src/**/*.tsx"
-npx command-codemod should-filter "src/**/*.tsx"
+npx modern-cmdk import-rewrite "src/**/*.tsx"
+npx modern-cmdk data-attrs "src/**/*.tsx"
+npx modern-cmdk forward-ref "src/**/*.tsx"
+npx modern-cmdk should-filter "src/**/*.tsx"
 ```
 
 ### --dry-run
@@ -19,7 +19,7 @@ npx command-codemod should-filter "src/**/*.tsx"
 Preview changes without writing files:
 
 ```bash
-npx command-codemod import-rewrite "src/**/*.tsx" --dry-run
+npx modern-cmdk import-rewrite "src/**/*.tsx" --dry-run
 ```
 
 ## Transform Details
@@ -28,7 +28,7 @@ npx command-codemod import-rewrite "src/**/*.tsx" --dry-run
 
 ```diff
 - import { Command } from 'cmdk'
-+ import { Command } from '@crimson_dev/command-react'
++ import { Command } from 'modern-cmdk/react'
 ```
 
 Handles: named imports, default imports, `export * from`, `import()`, `require()`.
@@ -73,9 +73,9 @@ React 19 no longer needs `forwardRef` — `ref` is a normal prop.
 
 ## Breaking Changes
 
-| cmdk | @crimson_dev/command-react |
+| cmdk | modern-cmdk/react |
 |------|--------------------------|
-| `import { Command } from 'cmdk'` | `import { Command } from '@crimson_dev/command-react'` |
+| `import { Command } from 'cmdk'` | `import { Command } from 'modern-cmdk/react'` |
 | `[cmdk-item]` | `[data-command-item]` |
 | `--cmdk-list-height` | `--command-list-height` |
 | `React.forwardRef` | `ref` as prop |

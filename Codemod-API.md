@@ -1,19 +1,19 @@
 # Codemod API Reference
 
-Complete API for `@crimson_dev/command-codemod` — automated migration from `cmdk` to `@crimson_dev/command`.
+Complete API for `modern-cmdk` — automated migration from `cmdk` to `modern-cmdk`.
 
 ---
 
 ## Installation
 
 ```bash
-pnpm add -D @crimson_dev/command-codemod
+pnpm add -D modern-cmdk
 ```
 
 Or run directly:
 
 ```bash
-npx @crimson_dev/command-codemod --help
+npx modern-cmdk --help
 ```
 
 ---
@@ -55,7 +55,7 @@ command-codemod src/components/CommandPalette.tsx
 
 ### `import-rewrite`
 
-Rewrites `cmdk` imports to `@crimson_dev/command-react`.
+Rewrites `cmdk` imports to `modern-cmdk/react`.
 
 **Before:**
 ```tsx
@@ -66,9 +66,9 @@ const Cmd = await import('cmdk');
 
 **After:**
 ```tsx
-import { Command } from '@crimson_dev/command-react';
-import type { CommandProps } from '@crimson_dev/command-react';
-const Cmd = await import('@crimson_dev/command-react');
+import { Command } from 'modern-cmdk/react';
+import type { CommandProps } from 'modern-cmdk/react';
+const Cmd = await import('modern-cmdk/react');
 ```
 
 Handles:
@@ -150,7 +150,7 @@ Use transforms programmatically with jscodeshift:
 
 ```typescript
 import { applyTransform } from 'jscodeshift/core';
-import importRewrite from '@crimson_dev/command-codemod/transforms/import-rewrite';
+import importRewrite from 'modern-cmdk/transforms/import-rewrite';
 
 const result = applyTransform(
   importRewrite,

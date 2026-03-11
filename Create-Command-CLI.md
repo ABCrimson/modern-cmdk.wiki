@@ -1,15 +1,15 @@
 # Create Command CLI
 
-Scaffold a new @crimson_dev/command project instantly.
+Scaffold a new modern-cmdk project instantly.
 
 ## Usage
 
 ```bash
-npm create @crimson_dev/command
+npm create modern-cmdk
 # or
-pnpm create @crimson_dev/command
+pnpm create modern-cmdk
 # or
-yarn create @crimson_dev/command
+yarn create modern-cmdk
 ```
 
 ## Templates
@@ -24,7 +24,7 @@ yarn create @crimson_dev/command
 
 ```
 my-command-palette/
-  package.json          # @crimson_dev/command + command-react deps
+  package.json          # modern-cmdk + command-react deps
   tsconfig.json         # ES2026 target, strict mode
   src/
     command-palette.tsx  # Ready-to-use component
@@ -33,5 +33,5 @@ my-command-palette/
 ## Options
 
 ```bash
-npm create @crimson_dev/command -- --template react-dialog --name my-app
+npm create modern-cmdk -- --template react-dialog --name my-app
 ```

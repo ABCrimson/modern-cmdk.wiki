@@ -1,6 +1,6 @@
 # Project Structure
 
-Monorepo layout and package organization for `@crimson_dev/command`.
+Monorepo layout and package organization for `modern-cmdk`.
 
 ---
 
@@ -129,7 +129,7 @@ packages/command-codemod/
   src/
     cli.ts                    # CLI entry point
     transforms/
-      import-rewrite.ts       # cmdk -> @crimson_dev/command-react
+      import-rewrite.ts       # cmdk -> modern-cmdk/react
       data-attrs.ts           # [cmdk-*] -> [data-command-*]
       forward-ref.ts          # Remove forwardRef wrappers
       should-filter.ts        # shouldFilter -> filter
@@ -216,10 +216,10 @@ apps/playground/
 ## Dependency Graph
 
 ```
-@crimson_dev/command (core)
-  <- @crimson_dev/command-react (depends on core)
-  <- @crimson_dev/command-search-wasm (implements SearchEngine)
-  <- @crimson_dev/command-codemod (standalone, no runtime deps)
+modern-cmdk (core)
+  <- modern-cmdk/react (depends on core)
+  <- modern-cmdk-search-wasm (implements SearchEngine)
+  <- modern-cmdk (standalone, no runtime deps)
 
 apps/docs (depends on nothing at runtime)
 apps/playground (depends on command + command-react)

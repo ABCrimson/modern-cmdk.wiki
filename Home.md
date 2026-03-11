@@ -1,6 +1,6 @@
-# @crimson_dev/command Wiki
+# modern-cmdk Wiki
 
-Welcome to the **@crimson_dev/command** wiki — the complete reference for building command palettes with the modern web stack.
+Welcome to the **modern-cmdk** wiki — the definitive command palette engine for the modern web. **v1.1.0** — 14/15 benchmarks faster than cmdk, 11 exclusive features, 416 tests passing.
 
 ---
 
@@ -50,7 +50,7 @@ Welcome to the **@crimson_dev/command** wiki — the complete reference for buil
 
 ### Tooling
 - [[VS Code Extension]] — 10 snippets for fast development
-- [[Create Command CLI]] — npm create @crimson_dev/command scaffolding
+- [[Create Command CLI]] — npm create modern-cmdk scaffolding
 - [[Benchmarks]] — Performance baselines and regression detection
 
 ### Contributing

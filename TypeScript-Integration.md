@@ -1,13 +1,13 @@
 # TypeScript Integration
 
-`@crimson_dev/command` leverages TypeScript 6.0.1-rc features for maximum type safety.
+`modern-cmdk` leverages TypeScript 6.0.1-rc features for maximum type safety.
 
 ## Branded Types
 
 Item and group IDs are branded to prevent accidental string mixing:
 
 ```ts
-import { itemId, groupId } from '@crimson_dev/command';
+import { itemId, groupId } from 'modern-cmdk';
 
 const id = itemId('copy');    // ItemId (branded string)
 const gid = groupId('actions'); // GroupId (branded string)

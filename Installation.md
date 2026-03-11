@@ -10,37 +10,37 @@
 ### Core + React (most common)
 
 ```bash
-pnpm add @crimson_dev/command @crimson_dev/command-react
+pnpm add modern-cmdk modern-cmdk/react
 ```
 
 ### Core only (framework-agnostic)
 
 ```bash
-pnpm add @crimson_dev/command
+pnpm add modern-cmdk
 ```
 
 ### Optional: WASM Search
 
 ```bash
-pnpm add @crimson_dev/command-search-wasm
+pnpm add modern-cmdk-search-wasm
 ```
 
 ### Migration from cmdk
 
 ```bash
-pnpm add -D @crimson_dev/command-codemod
-npx command-codemod import-rewrite "src/**/*.tsx"
-npx command-codemod data-attrs "src/**/*.tsx"
-npx command-codemod forward-ref "src/**/*.tsx"
-npx command-codemod should-filter "src/**/*.tsx"
+pnpm add -D modern-cmdk
+npx modern-cmdk import-rewrite "src/**/*.tsx"
+npx modern-cmdk data-attrs "src/**/*.tsx"
+npx modern-cmdk forward-ref "src/**/*.tsx"
+npx modern-cmdk should-filter "src/**/*.tsx"
 ```
 
 ## Peer Dependencies
 
 | Package | Peer Dependency |
 |---------|----------------|
-| `@crimson_dev/command-react` | `react >= 19.0.0`, `react-dom >= 19.0.0` |
-| `@crimson_dev/command-search-wasm` | None (standalone WASM) |
+| `modern-cmdk/react` | `react >= 19.0.0`, `react-dom >= 19.0.0` |
+| `modern-cmdk-search-wasm` | None (standalone WASM) |
 
 ## TypeScript Configuration
 
@@ -61,6 +61,6 @@ Ensure your `tsconfig.json` targets ES2026:
 
 | Package | Gzipped |
 |---------|---------|
-| `@crimson_dev/command` | ≤ 3 KB |
-| `@crimson_dev/command-react` | ≤ 5 KB |
-| `@crimson_dev/command-search-wasm` (JS wrapper) | ≤ 2 KB |
+| `modern-cmdk` | ≤ 3 KB |
+| `modern-cmdk/react` | ≤ 5 KB |
+| `modern-cmdk-search-wasm` (JS wrapper) | ≤ 2 KB |

@@ -5,13 +5,13 @@ Optional Rust-compiled trigram index for sub-millisecond fuzzy search on 100K+ i
 ## Installation
 
 ```bash
-pnpm add @crimson_dev/command-search-wasm
+pnpm add modern-cmdk-search-wasm
 ```
 
 ## Main Thread Mode
 
 ```typescript
-import { createWasmSearchEngine } from '@crimson_dev/command-search-wasm';
+import { createWasmSearchEngine } from 'modern-cmdk-search-wasm';
 
 // await using for automatic cleanup
 await using engine = await createWasmSearchEngine();
@@ -25,7 +25,7 @@ const results = engine.search('query', items).toArray();
 For non-blocking UI with large datasets:
 
 ```typescript
-import { createWorkerWasmSearchEngine } from '@crimson_dev/command-search-wasm';
+import { createWorkerWasmSearchEngine } from 'modern-cmdk-search-wasm';
 
 await using engine = await createWorkerWasmSearchEngine();
 
@@ -47,8 +47,8 @@ Without these headers, the worker falls back to `postMessage` with structured cl
 ## Plugging into the State Machine
 
 ```typescript
-import { createCommandMachine } from '@crimson_dev/command';
-import { createWasmSearchEngine } from '@crimson_dev/command-search-wasm';
+import { createCommandMachine } from 'modern-cmdk';
+import { createWasmSearchEngine } from 'modern-cmdk-search-wasm';
 
 const wasmEngine = await createWasmSearchEngine();
 

@@ -1,6 +1,6 @@
 # SSR and Next.js
 
-`@crimson_dev/command-react` works with server-side rendering. All components have `"use client"` directives.
+`modern-cmdk/react` works with server-side rendering. All components have `"use client"` directives.
 
 ## Next.js App Router
 
@@ -8,7 +8,7 @@
 // app/components/command-palette.tsx
 'use client';
 
-import { Command } from '@crimson_dev/command-react';
+import { Command } from 'modern-cmdk/react';
 
 export function CommandPalette() {
   return (
@@ -31,13 +31,13 @@ The WASM engine is browser-only. Use dynamic imports:
 'use client';
 
 import { useEffect, useState } from 'react';
-import type { SearchEngine } from '@crimson_dev/command';
+import type { SearchEngine } from 'modern-cmdk';
 
 function useWasmSearch() {
   const [engine, setEngine] = useState<SearchEngine | null>(null);
 
   useEffect(() => {
-    import('@crimson_dev/command-search-wasm')
+    import('modern-cmdk-search-wasm')
       .then(({ createWasmSearchEngine }) => createWasmSearchEngine())
       .then(setEngine);
   }, []);

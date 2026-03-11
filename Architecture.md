@@ -4,15 +4,15 @@
 
 ```
 Layer 3: Optional Plugins
-  └─ @crimson_dev/command-search-wasm (Rust/WASM trigram index)
+  └─ modern-cmdk-search-wasm (Rust/WASM trigram index)
   └─ Web Worker Engine (off-main-thread search)
 
 Layer 2: React 19 Adapter
-  └─ @crimson_dev/command-react (compound components)
+  └─ modern-cmdk/react (compound components)
   └─ useSyncExternalStore, useTransition, useOptimistic
 
 Layer 1: Core Engine
-  └─ @crimson_dev/command (pure TypeScript state machine)
+  └─ modern-cmdk (pure TypeScript state machine)
   └─ Search Engine (pluggable scorer)
   └─ Frecency Engine (Temporal.Duration decay)
   └─ Keyboard Registry (RegExp.escape parser)

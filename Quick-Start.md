@@ -5,7 +5,7 @@
 ```tsx
 'use client';
 
-import { Command } from '@crimson_dev/command-react';
+import { Command } from 'modern-cmdk/react';
 
 export function CommandPalette() {
   return (
@@ -33,7 +33,7 @@ export function CommandPalette() {
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Command } from '@crimson_dev/command-react';
+import { Command } from 'modern-cmdk/react';
 
 export function CommandDialog() {
   const [open, setOpen] = useState(false);
@@ -69,7 +69,7 @@ export function CommandDialog() {
 ## Core Engine (No React)
 
 ```ts
-import { createCommandMachine, itemId } from '@crimson_dev/command';
+import { createCommandMachine, itemId } from 'modern-cmdk';
 
 using machine = createCommandMachine({
   items: [

@@ -1,6 +1,6 @@
 # Core API Reference
 
-Complete API for `@crimson_dev/command` — the framework-agnostic core engine.
+Complete API for `modern-cmdk` — the framework-agnostic core engine.
 
 ---
 
@@ -166,7 +166,7 @@ In-memory storage, no persistence. Default if none provided.
 IndexedDB persistence via `idb-keyval`. Data survives page reloads.
 
 ```typescript
-import { IdbFrecencyStorage } from '@crimson_dev/command';
+import { IdbFrecencyStorage } from 'modern-cmdk';
 
 using storage = new IdbFrecencyStorage();
 using engine = new FrecencyEngine({ storage, namespace: 'app' });

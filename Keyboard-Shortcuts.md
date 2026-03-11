@@ -25,7 +25,7 @@ Shortcuts use a modifier+key string format:
 ## Parser API
 
 ```typescript
-import { parseShortcut, formatShortcut } from '@crimson_dev/command';
+import { parseShortcut, formatShortcut } from 'modern-cmdk';
 
 const parsed = parseShortcut('Mod+Shift+P');
 // { meta: true, ctrl: false, shift: true, alt: false, key: 'p' }
@@ -38,7 +38,7 @@ const display = formatShortcut(parsed);
 ## Conflict Detection
 
 ```typescript
-import { detectConflicts } from '@crimson_dev/command';
+import { detectConflicts } from 'modern-cmdk';
 
 const shortcuts = [
   { id: 'copy', shortcut: 'Mod+C' },

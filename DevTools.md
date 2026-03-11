@@ -5,7 +5,7 @@
 ## Usage
 
 ```tsx
-import { Command, useCommandDevtools } from '@crimson_dev/command-react';
+import { Command, useCommandDevtools } from 'modern-cmdk/react';
 
 function MyCommand() {
   useCommandDevtools('main-palette');

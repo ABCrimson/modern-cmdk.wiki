@@ -5,7 +5,7 @@ The core engine provides a pluggable telemetry middleware for tracking command p
 ## Usage
 
 ```ts
-import { createCommandMachine, createTelemetryMiddleware } from '@crimson_dev/command';
+import { createCommandMachine, createTelemetryMiddleware } from 'modern-cmdk';
 
 const telemetry = createTelemetryMiddleware({
   onPaletteOpen() {

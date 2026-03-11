@@ -30,7 +30,7 @@ engine.search('app', items);   // → 500 results (from 2K candidates)
 Provide a custom scorer function:
 
 ```typescript
-import { createSearchEngine, type ScorerFn } from '@crimson_dev/command';
+import { createSearchEngine, type ScorerFn } from 'modern-cmdk';
 
 const myScorer: ScorerFn = (query, item) => {
   if (item.value.toLowerCase().includes(query.toLowerCase())) {
@@ -47,7 +47,7 @@ using engine = createSearchEngine({ scorer: myScorer });
 For datasets > 10K items, use the WASM trigram index:
 
 ```typescript
-import { createWasmSearchEngine } from '@crimson_dev/command-search-wasm';
+import { createWasmSearchEngine } from 'modern-cmdk-search-wasm';
 
 await using engine = await createWasmSearchEngine();
 engine.index(items);

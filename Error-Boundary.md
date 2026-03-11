@@ -5,7 +5,7 @@
 ## Basic Usage
 
 ```tsx
-import { Command, CommandErrorBoundary } from '@crimson_dev/command-react';
+import { Command, CommandErrorBoundary } from 'modern-cmdk/react';
 
 function App() {
   return (

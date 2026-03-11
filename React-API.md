@@ -1,13 +1,13 @@
 # React API Reference
 
-Complete API for `@crimson_dev/command-react` — the React 19 compound component adapter.
+Complete API for `modern-cmdk/react` — the React 19 compound component adapter.
 
 ---
 
 ## Installation
 
 ```bash
-pnpm add @crimson_dev/command-react
+pnpm add modern-cmdk/react
 ```
 
 Peer dependencies: `react@^19.3.0`, `@radix-ui/react-dialog@^1.4.4`
