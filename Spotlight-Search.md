@@ -1,5 +1,5 @@
-# Spotlight-Search Recipe
+# Spotlight Search
 
-See the full recipe with code examples in the documentation:
+This wiki is retired; the maintained documentation is at https://abcrimson.github.io/modern-cmdk/
 
-**[command.crimson.dev/recipes/spotlight-search](https://command.crimson.dev/recipes/spotlight-search)**
+Closest docs page: https://abcrimson.github.io/modern-cmdk/recipes/spotlight-search

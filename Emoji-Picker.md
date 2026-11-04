@@ -1,5 +1,5 @@
-# Emoji-Picker Recipe
+# Emoji Picker
 
-See the full recipe with code examples in the documentation:
+This wiki is retired; the maintained documentation is at https://abcrimson.github.io/modern-cmdk/
 
-**[command.crimson.dev/recipes/emoji-picker](https://command.crimson.dev/recipes/emoji-picker)**
+Closest docs page: https://abcrimson.github.io/modern-cmdk/recipes/emoji-picker

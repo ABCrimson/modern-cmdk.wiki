@@ -1,62 +1,41 @@
-# modern-cmdk Wiki
+# modern-cmdk wiki
 
-Welcome to the **modern-cmdk** wiki — the definitive command palette engine for the modern web. **v1.1.0** — 14/15 benchmarks faster than cmdk, 11 exclusive features, 416 tests passing.
+This wiki is retired; the maintained documentation is at https://abcrimson.github.io/modern-cmdk/
 
----
+Every former page is now a pointer to its closest docs page:
 
-## Quick Navigation
-
-### Getting Started
-- [[Installation]] — Package setup with pnpm, npm, or yarn
-- [[Quick Start]] — Your first command palette in 2 minutes
-- [[Migration from cmdk]] — Automated migration with codemods
-
-### Core Concepts
-- [[Architecture]] — Three-layer design, state machine, plugin system
-- [[State Machine]] — Events, state transitions, subscriber pattern
-- [[Search Engine]] — Fuzzy scoring, incremental filtering, pluggable interface
-- [[Frecency]] — Frequency x recency ranking with Temporal decay
-- [[Keyboard Shortcuts]] — Registry, parser, conflict detection
-- [[Telemetry]] — Pluggable telemetry middleware for analytics
-
-### React 19 Adapter
-- [[Compound Components]] — Command, Input, List, Item, Group, Dialog
-- [[Error Boundary]] — CommandErrorBoundary with fallback UI
-- [[DevTools]] — useCommandDevtools() for browser inspection
-- [[Virtualization]] — Automatic virtual scrolling for large datasets
-- [[Accessibility]] — WAI-ARIA, forced-colors, screen readers
-
-### Advanced
-- [[WASM Search]] — Rust trigram index, Web Worker mode, graceful fallback
-- [[Theming]] — OKLCH color space, CSS custom properties, dark mode
-- [[CSS Customization]] — 19 CSS custom properties, @layer, logical properties
-- [[GPU Animations]] — @starting-style, scroll-timeline, spring easing
-- [[ES2026 Features]] — Iterator Helpers, Temporal, using/await using
-- [[SSR and Next.js]] — Server-side rendering integration
-- [[TypeScript Integration]] — Branded types, NoInfer, Disposable patterns
-
-### Recipes
-- [[File Picker]] — Build a VS Code-like file picker
-- [[Emoji Picker]] — Emoji search with categories
-- [[AI Chat Commands]] — Slash commands for AI assistants
-- [[Nested Commands]] — Multi-level command navigation
-- [[Spotlight Search]] — macOS Spotlight-style search
-
-### API Reference
-- [[Core API]] — createCommandMachine, createSearchEngine, FrecencyEngine
-- [[React API]] — All 14 compound components, hooks, and error boundary
-- [[WASM API]] — createWasmSearchEngine, createWorkerWasmSearchEngine
-- [[Codemod API]] — CLI usage and transform details
-
-### Tooling
-- [[VS Code Extension]] — 10 snippets for fast development
-- [[Create Command CLI]] — npm create modern-cmdk scaffolding
-- [[Benchmarks]] — Performance baselines and regression detection
-
-### Contributing
-- [[Development Setup]] — Clone, install, test, benchmark
-- [[Project Structure]] — Monorepo layout and conventions
-
----
-
-**Stack:** TypeScript 6.0.1-rc | React 19.3.0-canary | ES2026 | Node.js 25.8.0 | Radix UI | Vitest | Playwright | Biome
+- [AI Chat Commands](AI-Chat-Commands): https://abcrimson.github.io/modern-cmdk/recipes/ai-chat-commands
+- [Accessibility](Accessibility): https://abcrimson.github.io/modern-cmdk/guide/accessibility
+- [Architecture](Architecture): https://abcrimson.github.io/modern-cmdk/guide/architecture
+- [Benchmarks](Benchmarks): https://abcrimson.github.io/modern-cmdk/benchmarks
+- [CSS Customization](CSS-Customization): https://abcrimson.github.io/modern-cmdk/guide/theming
+- [Codemod API](Codemod-API): https://abcrimson.github.io/modern-cmdk/guide/migration-from-cmdk
+- [Compound Components](Compound-Components): https://abcrimson.github.io/modern-cmdk/guide/basic-usage
+- [Core API](Core-API): https://abcrimson.github.io/modern-cmdk/api/command
+- [Create Command CLI](Create-Command-CLI): https://abcrimson.github.io/modern-cmdk/
+- [DevTools](DevTools): https://abcrimson.github.io/modern-cmdk/
+- [Development Setup](Development-Setup): https://github.com/ABCrimson/modern-cmdk/blob/main/CONTRIBUTING.md
+- Language Features (retired page): https://abcrimson.github.io/modern-cmdk/
+- [Emoji Picker](Emoji-Picker): https://abcrimson.github.io/modern-cmdk/recipes/emoji-picker
+- [Error Boundary](Error-Boundary): https://abcrimson.github.io/modern-cmdk/api/command-react
+- [File Picker](File-Picker): https://abcrimson.github.io/modern-cmdk/recipes/file-picker
+- [Frecency](Frecency): https://abcrimson.github.io/modern-cmdk/guide/frecency
+- [Installation](Installation): https://abcrimson.github.io/modern-cmdk/guide/installation
+- [Keyboard Shortcuts](Keyboard-Shortcuts): https://abcrimson.github.io/modern-cmdk/guide/shortcuts
+- [Migration from cmdk](Migration-from-cmdk): https://abcrimson.github.io/modern-cmdk/guide/migration-from-cmdk
+- [Nested Commands](Nested-Commands): https://abcrimson.github.io/modern-cmdk/recipes/nested-commands
+- [Project Structure](Project-Structure): https://github.com/ABCrimson/modern-cmdk/blob/main/CONTRIBUTING.md
+- [Quick Start](Quick-Start): https://abcrimson.github.io/modern-cmdk/guide/getting-started
+- [React API](React-API): https://abcrimson.github.io/modern-cmdk/api/command-react
+- [SSR and Next.js](SSR-and-Next.js): https://abcrimson.github.io/modern-cmdk/guide/ssr
+- [Search Engine](Search-Engine): https://abcrimson.github.io/modern-cmdk/api/command
+- [Spotlight Search](Spotlight-Search): https://abcrimson.github.io/modern-cmdk/recipes/spotlight-search
+- [State Machine](State-Machine): https://abcrimson.github.io/modern-cmdk/guide/architecture
+- [Telemetry](Telemetry): https://abcrimson.github.io/modern-cmdk/
+- [Theming](Theming): https://abcrimson.github.io/modern-cmdk/guide/theming
+- [TypeScript Integration](TypeScript-Integration): https://abcrimson.github.io/modern-cmdk/guide/typescript-integration
+- [VS Code Extension](VS-Code-Extension): https://abcrimson.github.io/modern-cmdk/
+- [Virtualization](Virtualization): https://abcrimson.github.io/modern-cmdk/guide/virtualization
+- [WASM API](WASM-API): https://abcrimson.github.io/modern-cmdk/api/command-search-wasm
+- [WASM Search](WASM-Search): https://abcrimson.github.io/modern-cmdk/api/command-search-wasm
+- [GPU Animations](GPU-Animations): https://abcrimson.github.io/modern-cmdk/

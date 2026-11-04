@@ -1,5 +1,5 @@
-# AI-Chat-Commands Recipe
+# AI Chat Commands
 
-See the full recipe with code examples in the documentation:
+This wiki is retired; the maintained documentation is at https://abcrimson.github.io/modern-cmdk/
 
-**[command.crimson.dev/recipes/ai-chat-commands](https://command.crimson.dev/recipes/ai-chat-commands)**
+Closest docs page: https://abcrimson.github.io/modern-cmdk/recipes/ai-chat-commands
