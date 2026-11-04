@@ -10,7 +10,7 @@ Every former page is now a pointer to its closest docs page:
 - [Benchmarks](Benchmarks): https://abcrimson.github.io/modern-cmdk/benchmarks
 - [CSS Customization](CSS-Customization): https://abcrimson.github.io/modern-cmdk/guide/theming
 - [Codemod API](Codemod-API): https://abcrimson.github.io/modern-cmdk/guide/migration-from-cmdk
-- [Compound Components](Compound-Components): https://abcrimson.github.io/modern-cmdk/guide/basic-usage
+- [Compound Components](Compound-Components): https://abcrimson.github.io/modern-cmdk/api/command-react
 - [Core API](Core-API): https://abcrimson.github.io/modern-cmdk/api/command
 - [Create Command CLI](Create-Command-CLI): https://abcrimson.github.io/modern-cmdk/
 - [DevTools](DevTools): https://abcrimson.github.io/modern-cmdk/
@@ -31,7 +31,7 @@ Every former page is now a pointer to its closest docs page:
 - [Search Engine](Search-Engine): https://abcrimson.github.io/modern-cmdk/api/command
 - [Spotlight Search](Spotlight-Search): https://abcrimson.github.io/modern-cmdk/recipes/spotlight-search
 - [State Machine](State-Machine): https://abcrimson.github.io/modern-cmdk/guide/architecture
-- [Telemetry](Telemetry): https://abcrimson.github.io/modern-cmdk/
+- [Telemetry](Telemetry): https://abcrimson.github.io/modern-cmdk/api/command#telemetry
 - [Theming](Theming): https://abcrimson.github.io/modern-cmdk/guide/theming
 - [TypeScript Integration](TypeScript-Integration): https://abcrimson.github.io/modern-cmdk/guide/typescript-integration
 - [VS Code Extension](VS-Code-Extension): https://abcrimson.github.io/modern-cmdk/
