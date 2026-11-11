@@ -1,5 +1,3 @@
 # Codemod API
 
-This wiki is retired; the maintained documentation is at https://abcrimson.github.io/modern-cmdk/
-
-Closest docs page: https://abcrimson.github.io/modern-cmdk/guide/migration-from-cmdk
+**This page moved.** Codemod API now lives at **[modern-cmdk-codemod on npm](https://www.npmjs.com/package/modern-cmdk-codemod)**. The wiki was retired on 2026-11-04; the documentation is at https://abcrimson.github.io/modern-cmdk/.

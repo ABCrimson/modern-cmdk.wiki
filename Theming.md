@@ -1,5 +1,3 @@
 # Theming
 
-This wiki is retired; the maintained documentation is at https://abcrimson.github.io/modern-cmdk/
-
-Closest docs page: https://abcrimson.github.io/modern-cmdk/guide/theming
+**This page moved.** Theming now lives at **[Theming](https://abcrimson.github.io/modern-cmdk/guide/theming.html)**. The wiki was retired on 2026-11-04; the documentation is at https://abcrimson.github.io/modern-cmdk/.

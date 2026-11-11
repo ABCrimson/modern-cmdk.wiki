@@ -1,5 +1,3 @@
 # Nested Commands
 
-This wiki is retired; the maintained documentation is at https://abcrimson.github.io/modern-cmdk/
-
-Closest docs page: https://abcrimson.github.io/modern-cmdk/recipes/nested-commands
+**This page moved.** Nested Commands now lives at **[Nested commands](https://abcrimson.github.io/modern-cmdk/recipes/nested-commands.html)**. The wiki was retired on 2026-11-04; the documentation is at https://abcrimson.github.io/modern-cmdk/.

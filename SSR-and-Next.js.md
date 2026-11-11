@@ -1,5 +1,3 @@
 # SSR and Next.js
 
-This wiki is retired; the maintained documentation is at https://abcrimson.github.io/modern-cmdk/
-
-Closest docs page: https://abcrimson.github.io/modern-cmdk/guide/ssr
+**This page moved.** SSR and Next.js now lives at **[SSR and Next.js](https://abcrimson.github.io/modern-cmdk/guide/ssr.html)**. The wiki was retired on 2026-11-04; the documentation is at https://abcrimson.github.io/modern-cmdk/.

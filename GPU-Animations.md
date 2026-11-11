@@ -1,5 +1,3 @@
 # GPU Animations
 
-This wiki is retired; the maintained documentation is at https://abcrimson.github.io/modern-cmdk/
-
-Closest docs page: https://abcrimson.github.io/modern-cmdk/
+**This page moved.** GPU Animations has no replacement page. The wiki was retired on 2026-11-04; the documentation is at **[abcrimson.github.io/modern-cmdk](https://abcrimson.github.io/modern-cmdk/)**.
